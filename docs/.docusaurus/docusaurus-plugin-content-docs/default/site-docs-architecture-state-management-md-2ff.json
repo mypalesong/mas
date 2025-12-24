@@ -1,0 +1,29 @@
+{
+  "id": "architecture/state-management",
+  "title": "State Management",
+  "description": "Distributed state management strategies for Multi-Agent Systems",
+  "source": "@site/docs/architecture/state-management.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/state-management",
+  "permalink": "/mas/ko/architecture/state-management",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/state-management.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "State Management",
+    "description": "Distributed state management strategies for Multi-Agent Systems"
+  },
+  "sidebar": "architectureSidebar",
+  "previous": {
+    "title": "Communication Patterns",
+    "permalink": "/mas/ko/architecture/communication-patterns"
+  },
+  "next": {
+    "title": "Agent Lifecycle",
+    "permalink": "/mas/ko/architecture/agent-lifecycle"
+  }
+}

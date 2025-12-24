@@ -1,0 +1,25 @@
+{
+  "id": "observability/grafana/agent-monitoring",
+  "title": "Agent Monitoring",
+  "description": "Real-time agent monitoring with Grafana",
+  "source": "@site/docs/observability/grafana/agent-monitoring.md",
+  "sourceDirName": "observability/grafana",
+  "slug": "/observability/grafana/agent-monitoring",
+  "permalink": "/mas/ko/observability/grafana/agent-monitoring",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/grafana/agent-monitoring.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Agent Monitoring",
+    "description": "Real-time agent monitoring with Grafana"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Alerting",
+    "permalink": "/mas/ko/observability/grafana/alerting"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "policy/policy-as-code",
+  "title": "Policy as Code",
+  "description": "Implementing policies as code with OPA and Rego",
+  "source": "@site/docs/policy/policy-as-code.md",
+  "sourceDirName": "policy",
+  "slug": "/policy/policy-as-code",
+  "permalink": "/mas/ko/policy/policy-as-code",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/policy/policy-as-code.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Policy as Code",
+    "description": "Implementing policies as code with OPA and Rego"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "OPA Overview",
+    "permalink": "/mas/ko/policy/opa-overview"
+  },
+  "next": {
+    "title": "Agent Authorization",
+    "permalink": "/mas/ko/policy/agent-authorization"
+  }
+}

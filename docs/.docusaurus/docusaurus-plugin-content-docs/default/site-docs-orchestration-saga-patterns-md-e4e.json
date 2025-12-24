@@ -1,0 +1,29 @@
+{
+  "id": "orchestration/saga-patterns",
+  "title": "Saga Patterns",
+  "description": "Implementing saga patterns for distributed transactions in MAS",
+  "source": "@site/docs/orchestration/saga-patterns.md",
+  "sourceDirName": "orchestration",
+  "slug": "/orchestration/saga-patterns",
+  "permalink": "/mas/ko/orchestration/saga-patterns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/orchestration/saga-patterns.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Saga Patterns",
+    "description": "Implementing saga patterns for distributed transactions in MAS"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Activity Patterns",
+    "permalink": "/mas/ko/orchestration/activity-patterns"
+  },
+  "next": {
+    "title": "Error Handling",
+    "permalink": "/mas/ko/orchestration/error-handling"
+  }
+}

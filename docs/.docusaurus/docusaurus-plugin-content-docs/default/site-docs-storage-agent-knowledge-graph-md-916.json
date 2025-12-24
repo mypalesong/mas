@@ -1,0 +1,29 @@
+{
+  "id": "storage/agent-knowledge-graph",
+  "title": "Agent Knowledge Graph",
+  "description": "Building knowledge graphs for agent memory and reasoning",
+  "source": "@site/docs/storage/agent-knowledge-graph.md",
+  "sourceDirName": "storage",
+  "slug": "/storage/agent-knowledge-graph",
+  "permalink": "/mas/ko/storage/agent-knowledge-graph",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/storage/agent-knowledge-graph.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Agent Knowledge Graph",
+    "description": "Building knowledge graphs for agent memory and reasoning"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Graph Modeling",
+    "permalink": "/mas/ko/storage/graph-modeling"
+  },
+  "next": {
+    "title": "Relationship Patterns",
+    "permalink": "/mas/ko/storage/relationship-patterns"
+  }
+}

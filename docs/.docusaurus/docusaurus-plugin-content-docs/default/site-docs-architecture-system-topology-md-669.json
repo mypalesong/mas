@@ -1,0 +1,29 @@
+{
+  "id": "architecture/system-topology",
+  "title": "System Topology",
+  "description": "Network architecture and deployment topology for Multi-Agent Systems",
+  "source": "@site/docs/architecture/system-topology.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/system-topology",
+  "permalink": "/mas/ko/architecture/system-topology",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/system-topology.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "System Topology",
+    "description": "Network architecture and deployment topology for Multi-Agent Systems"
+  },
+  "sidebar": "architectureSidebar",
+  "previous": {
+    "title": "Design Principles",
+    "permalink": "/mas/ko/architecture/design-principles"
+  },
+  "next": {
+    "title": "Communication Patterns",
+    "permalink": "/mas/ko/architecture/communication-patterns"
+  }
+}

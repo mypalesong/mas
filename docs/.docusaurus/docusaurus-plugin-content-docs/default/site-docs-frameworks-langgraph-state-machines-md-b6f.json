@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/langgraph/state-machines",
+  "title": "State Machines",
+  "description": "Implementing complex state machines with LangGraph",
+  "source": "@site/docs/frameworks/langgraph/state-machines.md",
+  "sourceDirName": "frameworks/langgraph",
+  "slug": "/frameworks/langgraph/state-machines",
+  "permalink": "/mas/ko/frameworks/langgraph/state-machines",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/langgraph/state-machines.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "State Machines",
+    "description": "Implementing complex state machines with LangGraph"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Graph Architecture",
+    "permalink": "/mas/ko/frameworks/langgraph/graph-architecture"
+  },
+  "next": {
+    "title": "Memory & Persistence",
+    "permalink": "/mas/ko/frameworks/langgraph/memory-persistence"
+  }
+}

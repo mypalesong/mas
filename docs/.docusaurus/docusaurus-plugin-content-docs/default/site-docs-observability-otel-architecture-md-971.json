@@ -1,0 +1,29 @@
+{
+  "id": "observability/otel/architecture",
+  "title": "OTEL Architecture",
+  "description": "OpenTelemetry architecture for multi-agent systems",
+  "source": "@site/docs/observability/otel/architecture.md",
+  "sourceDirName": "observability/otel",
+  "slug": "/observability/otel/architecture",
+  "permalink": "/mas/ko/observability/otel/architecture",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/otel/architecture.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "OTEL Architecture",
+    "description": "OpenTelemetry architecture for multi-agent systems"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Agent Telemetry",
+    "permalink": "/mas/ko/observability/agent-telemetry"
+  },
+  "next": {
+    "title": "Instrumentation",
+    "permalink": "/mas/ko/observability/otel/instrumentation"
+  }
+}

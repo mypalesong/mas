@@ -1,0 +1,29 @@
+{
+  "id": "observability/three-pillars",
+  "title": "Three Pillars",
+  "description": "Traces, Metrics, and Logs for Multi-Agent Systems",
+  "source": "@site/docs/observability/three-pillars.md",
+  "sourceDirName": "observability",
+  "slug": "/observability/three-pillars",
+  "permalink": "/mas/ko/observability/three-pillars",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/three-pillars.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Three Pillars",
+    "description": "Traces, Metrics, and Logs for Multi-Agent Systems"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Observability Overview",
+    "permalink": "/mas/ko/observability/overview"
+  },
+  "next": {
+    "title": "Agent Telemetry",
+    "permalink": "/mas/ko/observability/agent-telemetry"
+  }
+}

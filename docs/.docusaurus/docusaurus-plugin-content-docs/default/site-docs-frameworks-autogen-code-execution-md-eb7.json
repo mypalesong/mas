@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/autogen/code-execution",
+  "title": "Code Execution",
+  "description": "Safe code execution in AutoGen agents",
+  "source": "@site/docs/frameworks/autogen/code-execution.md",
+  "sourceDirName": "frameworks/autogen",
+  "slug": "/frameworks/autogen/code-execution",
+  "permalink": "/mas/ko/frameworks/autogen/code-execution",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/autogen/code-execution.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Code Execution",
+    "description": "Safe code execution in AutoGen agents"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Group Chat",
+    "permalink": "/mas/ko/frameworks/autogen/group-chat"
+  },
+  "next": {
+    "title": "Custom Agents",
+    "permalink": "/mas/ko/frameworks/autogen/custom-agents"
+  }
+}

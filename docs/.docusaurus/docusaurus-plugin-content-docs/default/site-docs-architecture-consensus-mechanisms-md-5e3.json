@@ -1,0 +1,29 @@
+{
+  "id": "architecture/consensus-mechanisms",
+  "title": "Consensus Mechanisms",
+  "description": "Achieving consensus in Multi-Agent Systems for collaborative decision-making",
+  "source": "@site/docs/architecture/consensus-mechanisms.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/consensus-mechanisms",
+  "permalink": "/mas/ko/architecture/consensus-mechanisms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/consensus-mechanisms.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "title": "Consensus Mechanisms",
+    "description": "Achieving consensus in Multi-Agent Systems for collaborative decision-making"
+  },
+  "sidebar": "architectureSidebar",
+  "previous": {
+    "title": "Message Protocols",
+    "permalink": "/mas/ko/architecture/message-protocols"
+  },
+  "next": {
+    "title": "Fault Tolerance",
+    "permalink": "/mas/ko/architecture/fault-tolerance"
+  }
+}

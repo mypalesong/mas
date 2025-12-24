@@ -1,0 +1,29 @@
+{
+  "id": "architecture/design-principles",
+  "title": "Design Principles",
+  "description": "Core design principles for Multi-Agent System architecture",
+  "source": "@site/docs/architecture/design-principles.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/design-principles",
+  "permalink": "/mas/ko/architecture/design-principles",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/design-principles.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Design Principles",
+    "description": "Core design principles for Multi-Agent System architecture"
+  },
+  "sidebar": "architectureSidebar",
+  "previous": {
+    "title": "Multi-Agent System Architecture",
+    "permalink": "/mas/ko/architecture/"
+  },
+  "next": {
+    "title": "System Topology",
+    "permalink": "/mas/ko/architecture/system-topology"
+  }
+}

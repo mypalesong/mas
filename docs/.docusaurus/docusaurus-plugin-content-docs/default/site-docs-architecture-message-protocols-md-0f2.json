@@ -1,0 +1,29 @@
+{
+  "id": "architecture/message-protocols",
+  "title": "Message Protocols",
+  "description": "Standardized message protocols for agent communication",
+  "source": "@site/docs/architecture/message-protocols.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/message-protocols",
+  "permalink": "/mas/ko/architecture/message-protocols",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/message-protocols.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "sidebar_position": 7,
+    "title": "Message Protocols",
+    "description": "Standardized message protocols for agent communication"
+  },
+  "sidebar": "architectureSidebar",
+  "previous": {
+    "title": "Agent Lifecycle",
+    "permalink": "/mas/ko/architecture/agent-lifecycle"
+  },
+  "next": {
+    "title": "Consensus Mechanisms",
+    "permalink": "/mas/ko/architecture/consensus-mechanisms"
+  }
+}

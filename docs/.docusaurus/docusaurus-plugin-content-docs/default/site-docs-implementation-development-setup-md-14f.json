@@ -1,0 +1,29 @@
+{
+  "id": "implementation/development-setup",
+  "title": "Development Setup",
+  "description": "Setting up your local development environment",
+  "source": "@site/docs/implementation/development-setup.md",
+  "sourceDirName": "implementation",
+  "slug": "/implementation/development-setup",
+  "permalink": "/mas/ko/implementation/development-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/development-setup.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Development Setup",
+    "description": "Setting up your local development environment"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Project Structure",
+    "permalink": "/mas/ko/implementation/project-structure"
+  },
+  "next": {
+    "title": "Multi-Agent Orchestration",
+    "permalink": "/mas/ko/implementation/reference/multi-agent-orchestration"
+  }
+}

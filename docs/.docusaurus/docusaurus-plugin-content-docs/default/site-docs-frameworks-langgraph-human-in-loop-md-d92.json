@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/langgraph/human-in-loop",
+  "title": "Human-in-the-Loop",
+  "description": "Implementing human oversight and interaction in LangGraph workflows",
+  "source": "@site/docs/frameworks/langgraph/human-in-loop.md",
+  "sourceDirName": "frameworks/langgraph",
+  "slug": "/frameworks/langgraph/human-in-loop",
+  "permalink": "/mas/ko/frameworks/langgraph/human-in-loop",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/langgraph/human-in-loop.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Human-in-the-Loop",
+    "description": "Implementing human oversight and interaction in LangGraph workflows"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Memory & Persistence",
+    "permalink": "/mas/ko/frameworks/langgraph/memory-persistence"
+  },
+  "next": {
+    "title": "AutoGen Overview",
+    "permalink": "/mas/ko/frameworks/autogen/overview"
+  }
+}

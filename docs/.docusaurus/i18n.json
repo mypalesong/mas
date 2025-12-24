@@ -1,0 +1,31 @@
+{
+  "defaultLocale": "en",
+  "locales": [
+    "en",
+    "ko"
+  ],
+  "path": "i18n",
+  "currentLocale": "ko",
+  "localeConfigs": {
+    "en": {
+      "label": "English",
+      "direction": "ltr",
+      "htmlLang": "en",
+      "calendar": "gregory",
+      "path": "en",
+      "translate": false,
+      "url": "https://mypalesong.github.io",
+      "baseUrl": "/mas/"
+    },
+    "ko": {
+      "label": "한국어",
+      "direction": "ltr",
+      "htmlLang": "ko",
+      "calendar": "gregory",
+      "path": "ko",
+      "translate": false,
+      "url": "https://mypalesong.github.io",
+      "baseUrl": "/mas/ko/"
+    }
+  }
+}

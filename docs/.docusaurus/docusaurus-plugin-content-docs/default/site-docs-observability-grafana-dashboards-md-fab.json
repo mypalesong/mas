@@ -1,0 +1,29 @@
+{
+  "id": "observability/grafana/dashboards",
+  "title": "Dashboards",
+  "description": "Grafana dashboards for MAS monitoring",
+  "source": "@site/docs/observability/grafana/dashboards.md",
+  "sourceDirName": "observability/grafana",
+  "slug": "/observability/grafana/dashboards",
+  "permalink": "/mas/ko/observability/grafana/dashboards",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/grafana/dashboards.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Dashboards",
+    "description": "Grafana dashboards for MAS monitoring"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Structured Logging",
+    "permalink": "/mas/ko/observability/logging/structured-logging"
+  },
+  "next": {
+    "title": "Alerting",
+    "permalink": "/mas/ko/observability/grafana/alerting"
+  }
+}

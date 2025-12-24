@@ -1,0 +1,29 @@
+{
+  "id": "implementation/reference/code-generation-pipeline",
+  "title": "Code Generation Pipeline",
+  "description": "Multi-agent system for code generation and review",
+  "source": "@site/docs/implementation/reference/code-generation-pipeline.md",
+  "sourceDirName": "implementation/reference",
+  "slug": "/implementation/reference/code-generation-pipeline",
+  "permalink": "/mas/ko/implementation/reference/code-generation-pipeline",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/reference/code-generation-pipeline.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Code Generation Pipeline",
+    "description": "Multi-agent system for code generation and review"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Research Agent System",
+    "permalink": "/mas/ko/implementation/reference/research-agent-system"
+  },
+  "next": {
+    "title": "Docker Compose",
+    "permalink": "/mas/ko/implementation/deployment/docker-compose"
+  }
+}

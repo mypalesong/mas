@@ -1,0 +1,29 @@
+{
+  "id": "architecture/agent-lifecycle",
+  "title": "Agent Lifecycle",
+  "description": "Complete lifecycle management of agents in a Multi-Agent System",
+  "source": "@site/docs/architecture/agent-lifecycle.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/agent-lifecycle",
+  "permalink": "/mas/ko/architecture/agent-lifecycle",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/agent-lifecycle.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "Agent Lifecycle",
+    "description": "Complete lifecycle management of agents in a Multi-Agent System"
+  },
+  "sidebar": "architectureSidebar",
+  "previous": {
+    "title": "State Management",
+    "permalink": "/mas/ko/architecture/state-management"
+  },
+  "next": {
+    "title": "Message Protocols",
+    "permalink": "/mas/ko/architecture/message-protocols"
+  }
+}

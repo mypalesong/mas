@@ -1,0 +1,25 @@
+{
+  "id": "policy/resource-policies",
+  "title": "Resource Policies",
+  "description": "Resource access control and quota management",
+  "source": "@site/docs/policy/resource-policies.md",
+  "sourceDirName": "policy",
+  "slug": "/policy/resource-policies",
+  "permalink": "/mas/ko/policy/resource-policies",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/policy/resource-policies.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Resource Policies",
+    "description": "Resource access control and quota management"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Agent Authorization",
+    "permalink": "/mas/ko/policy/agent-authorization"
+  }
+}

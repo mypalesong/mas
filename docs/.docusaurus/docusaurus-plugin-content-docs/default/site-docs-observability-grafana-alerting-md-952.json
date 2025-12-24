@@ -1,0 +1,29 @@
+{
+  "id": "observability/grafana/alerting",
+  "title": "Alerting",
+  "description": "Setting up alerts for MAS monitoring",
+  "source": "@site/docs/observability/grafana/alerting.md",
+  "sourceDirName": "observability/grafana",
+  "slug": "/observability/grafana/alerting",
+  "permalink": "/mas/ko/observability/grafana/alerting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/grafana/alerting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Alerting",
+    "description": "Setting up alerts for MAS monitoring"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Dashboards",
+    "permalink": "/mas/ko/observability/grafana/dashboards"
+  },
+  "next": {
+    "title": "Agent Monitoring",
+    "permalink": "/mas/ko/observability/grafana/agent-monitoring"
+  }
+}

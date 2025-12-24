@@ -1,0 +1,29 @@
+{
+  "id": "implementation/deployment/kubernetes",
+  "title": "Kubernetes",
+  "description": "Kubernetes deployment for production",
+  "source": "@site/docs/implementation/deployment/kubernetes.md",
+  "sourceDirName": "implementation/deployment",
+  "slug": "/implementation/deployment/kubernetes",
+  "permalink": "/mas/ko/implementation/deployment/kubernetes",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/deployment/kubernetes.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Kubernetes",
+    "description": "Kubernetes deployment for production"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Docker Compose",
+    "permalink": "/mas/ko/implementation/deployment/docker-compose"
+  },
+  "next": {
+    "title": "Monitoring Stack",
+    "permalink": "/mas/ko/implementation/deployment/monitoring-stack"
+  }
+}

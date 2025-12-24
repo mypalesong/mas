@@ -1,0 +1,29 @@
+{
+  "id": "observability/tracing/concepts",
+  "title": "Tracing Concepts",
+  "description": "Distributed tracing fundamentals for MAS",
+  "source": "@site/docs/observability/tracing/concepts.md",
+  "sourceDirName": "observability/tracing",
+  "slug": "/observability/tracing/concepts",
+  "permalink": "/mas/ko/observability/tracing/concepts",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/tracing/concepts.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Tracing Concepts",
+    "description": "Distributed tracing fundamentals for MAS"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Semantic Conventions",
+    "permalink": "/mas/ko/observability/otel/semantic-conventions"
+  },
+  "next": {
+    "title": "Jaeger Setup",
+    "permalink": "/mas/ko/observability/tracing/jaeger-setup"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "architecture/communication-patterns",
+  "title": "Communication Patterns",
+  "description": "Inter-agent communication patterns and protocols",
+  "source": "@site/docs/architecture/communication-patterns.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/communication-patterns",
+  "permalink": "/mas/ko/architecture/communication-patterns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/communication-patterns.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Communication Patterns",
+    "description": "Inter-agent communication patterns and protocols"
+  },
+  "sidebar": "architectureSidebar",
+  "previous": {
+    "title": "System Topology",
+    "permalink": "/mas/ko/architecture/system-topology"
+  },
+  "next": {
+    "title": "State Management",
+    "permalink": "/mas/ko/architecture/state-management"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "implementation/deployment/docker-compose",
+  "title": "Docker Compose",
+  "description": "Docker Compose deployment for development",
+  "source": "@site/docs/implementation/deployment/docker-compose.md",
+  "sourceDirName": "implementation/deployment",
+  "slug": "/implementation/deployment/docker-compose",
+  "permalink": "/mas/ko/implementation/deployment/docker-compose",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/deployment/docker-compose.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Docker Compose",
+    "description": "Docker Compose deployment for development"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Code Generation Pipeline",
+    "permalink": "/mas/ko/implementation/reference/code-generation-pipeline"
+  },
+  "next": {
+    "title": "Kubernetes",
+    "permalink": "/mas/ko/implementation/deployment/kubernetes"
+  }
+}

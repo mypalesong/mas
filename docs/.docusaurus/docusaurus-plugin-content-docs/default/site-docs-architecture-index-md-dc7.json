@@ -1,0 +1,25 @@
+{
+  "id": "architecture/index",
+  "title": "Multi-Agent System Architecture",
+  "description": "Enterprise-grade Multi-Agent System design principles and architecture patterns",
+  "source": "@site/docs/architecture/index.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/",
+  "permalink": "/mas/ko/architecture/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Multi-Agent System Architecture",
+    "description": "Enterprise-grade Multi-Agent System design principles and architecture patterns"
+  },
+  "sidebar": "architectureSidebar",
+  "next": {
+    "title": "Design Principles",
+    "permalink": "/mas/ko/architecture/design-principles"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "frameworks/comparison",
+  "title": "Framework Comparison",
+  "description": "Comprehensive comparison of Multi-Agent System frameworks",
+  "source": "@site/docs/frameworks/comparison.md",
+  "sourceDirName": "frameworks",
+  "slug": "/frameworks/comparison",
+  "permalink": "/mas/ko/frameworks/comparison",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/comparison.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Framework Comparison",
+    "description": "Comprehensive comparison of Multi-Agent System frameworks"
+  },
+  "sidebar": "frameworksSidebar",
+  "next": {
+    "title": "LangGraph Overview",
+    "permalink": "/mas/ko/frameworks/langgraph/overview"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "implementation/best-practices/performance",
+  "title": "Performance",
+  "description": "Performance optimization for MAS",
+  "source": "@site/docs/implementation/best-practices/performance.md",
+  "sourceDirName": "implementation/best-practices",
+  "slug": "/implementation/best-practices/performance",
+  "permalink": "/mas/ko/implementation/best-practices/performance",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/best-practices/performance.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Performance",
+    "description": "Performance optimization for MAS"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Testing",
+    "permalink": "/mas/ko/implementation/best-practices/testing"
+  }
+}

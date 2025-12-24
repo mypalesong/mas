@@ -1,0 +1,29 @@
+{
+  "id": "observability/otel/instrumentation",
+  "title": "Instrumentation",
+  "description": "Instrumenting multi-agent systems with OpenTelemetry",
+  "source": "@site/docs/observability/otel/instrumentation.md",
+  "sourceDirName": "observability/otel",
+  "slug": "/observability/otel/instrumentation",
+  "permalink": "/mas/ko/observability/otel/instrumentation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/otel/instrumentation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Instrumentation",
+    "description": "Instrumenting multi-agent systems with OpenTelemetry"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "OTEL Architecture",
+    "permalink": "/mas/ko/observability/otel/architecture"
+  },
+  "next": {
+    "title": "Collector Configuration",
+    "permalink": "/mas/ko/observability/otel/collector-config"
+  }
+}

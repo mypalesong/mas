@@ -1,0 +1,29 @@
+{
+  "id": "observability/logging/log-aggregation",
+  "title": "Log Aggregation",
+  "description": "Centralized log collection for MAS",
+  "source": "@site/docs/observability/logging/log-aggregation.md",
+  "sourceDirName": "observability/logging",
+  "slug": "/observability/logging/log-aggregation",
+  "permalink": "/mas/ko/observability/logging/log-aggregation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/logging/log-aggregation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Log Aggregation",
+    "description": "Centralized log collection for MAS"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Loki Architecture",
+    "permalink": "/mas/ko/observability/logging/loki-architecture"
+  },
+  "next": {
+    "title": "Structured Logging",
+    "permalink": "/mas/ko/observability/logging/structured-logging"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/autogen/overview",
+  "title": "AutoGen Overview",
+  "description": "Introduction to Microsoft AutoGen for multi-agent conversations",
+  "source": "@site/docs/frameworks/autogen/overview.md",
+  "sourceDirName": "frameworks/autogen",
+  "slug": "/frameworks/autogen/overview",
+  "permalink": "/mas/ko/frameworks/autogen/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/autogen/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "AutoGen Overview",
+    "description": "Introduction to Microsoft AutoGen for multi-agent conversations"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Human-in-the-Loop",
+    "permalink": "/mas/ko/frameworks/langgraph/human-in-loop"
+  },
+  "next": {
+    "title": "Conversation Patterns",
+    "permalink": "/mas/ko/frameworks/autogen/conversation-patterns"
+  }
+}

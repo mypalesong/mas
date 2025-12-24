@@ -1,0 +1,29 @@
+{
+  "id": "implementation/deployment/monitoring-stack",
+  "title": "Monitoring Stack",
+  "description": "Complete observability stack deployment",
+  "source": "@site/docs/implementation/deployment/monitoring-stack.md",
+  "sourceDirName": "implementation/deployment",
+  "slug": "/implementation/deployment/monitoring-stack",
+  "permalink": "/mas/ko/implementation/deployment/monitoring-stack",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/deployment/monitoring-stack.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Monitoring Stack",
+    "description": "Complete observability stack deployment"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Kubernetes",
+    "permalink": "/mas/ko/implementation/deployment/kubernetes"
+  },
+  "next": {
+    "title": "Agent Design",
+    "permalink": "/mas/ko/implementation/best-practices/agent-design"
+  }
+}

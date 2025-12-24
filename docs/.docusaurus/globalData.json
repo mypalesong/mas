@@ -1,0 +1,361 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/mas/ko/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/mas/ko/",
+          "mainDocId": "architecture/index",
+          "docs": [
+            {
+              "id": "architecture/agent-lifecycle",
+              "path": "/mas/ko/architecture/agent-lifecycle",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "architecture/communication-patterns",
+              "path": "/mas/ko/architecture/communication-patterns",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "architecture/consensus-mechanisms",
+              "path": "/mas/ko/architecture/consensus-mechanisms",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "architecture/design-principles",
+              "path": "/mas/ko/architecture/design-principles",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "architecture/fault-tolerance",
+              "path": "/mas/ko/architecture/fault-tolerance",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "architecture/index",
+              "path": "/mas/ko/architecture/",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "architecture/message-protocols",
+              "path": "/mas/ko/architecture/message-protocols",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "architecture/state-management",
+              "path": "/mas/ko/architecture/state-management",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "architecture/system-topology",
+              "path": "/mas/ko/architecture/system-topology",
+              "sidebar": "architectureSidebar"
+            },
+            {
+              "id": "frameworks/autogen/code-execution",
+              "path": "/mas/ko/frameworks/autogen/code-execution",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/autogen/conversation-patterns",
+              "path": "/mas/ko/frameworks/autogen/conversation-patterns",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/autogen/custom-agents",
+              "path": "/mas/ko/frameworks/autogen/custom-agents",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/autogen/group-chat",
+              "path": "/mas/ko/frameworks/autogen/group-chat",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/autogen/overview",
+              "path": "/mas/ko/frameworks/autogen/overview",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/comparison",
+              "path": "/mas/ko/frameworks/comparison",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/langgraph/graph-architecture",
+              "path": "/mas/ko/frameworks/langgraph/graph-architecture",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/langgraph/human-in-loop",
+              "path": "/mas/ko/frameworks/langgraph/human-in-loop",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/langgraph/memory-persistence",
+              "path": "/mas/ko/frameworks/langgraph/memory-persistence",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/langgraph/overview",
+              "path": "/mas/ko/frameworks/langgraph/overview",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "frameworks/langgraph/state-machines",
+              "path": "/mas/ko/frameworks/langgraph/state-machines",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "implementation/best-practices/agent-design",
+              "path": "/mas/ko/implementation/best-practices/agent-design",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/best-practices/error-handling",
+              "path": "/mas/ko/implementation/best-practices/error-handling",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/best-practices/performance",
+              "path": "/mas/ko/implementation/best-practices/performance",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/best-practices/testing",
+              "path": "/mas/ko/implementation/best-practices/testing",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/deployment/docker-compose",
+              "path": "/mas/ko/implementation/deployment/docker-compose",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/deployment/kubernetes",
+              "path": "/mas/ko/implementation/deployment/kubernetes",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/deployment/monitoring-stack",
+              "path": "/mas/ko/implementation/deployment/monitoring-stack",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/development-setup",
+              "path": "/mas/ko/implementation/development-setup",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/project-structure",
+              "path": "/mas/ko/implementation/project-structure",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/quickstart",
+              "path": "/mas/ko/implementation/quickstart",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/reference/code-generation-pipeline",
+              "path": "/mas/ko/implementation/reference/code-generation-pipeline",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/reference/multi-agent-orchestration",
+              "path": "/mas/ko/implementation/reference/multi-agent-orchestration",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "implementation/reference/research-agent-system",
+              "path": "/mas/ko/implementation/reference/research-agent-system",
+              "sidebar": "implementationSidebar"
+            },
+            {
+              "id": "observability/agent-telemetry",
+              "path": "/mas/ko/observability/agent-telemetry",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/grafana/agent-monitoring",
+              "path": "/mas/ko/observability/grafana/agent-monitoring",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/grafana/alerting",
+              "path": "/mas/ko/observability/grafana/alerting",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/grafana/dashboards",
+              "path": "/mas/ko/observability/grafana/dashboards",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/logging/log-aggregation",
+              "path": "/mas/ko/observability/logging/log-aggregation",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/logging/loki-architecture",
+              "path": "/mas/ko/observability/logging/loki-architecture",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/logging/structured-logging",
+              "path": "/mas/ko/observability/logging/structured-logging",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/otel/architecture",
+              "path": "/mas/ko/observability/otel/architecture",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/otel/collector-config",
+              "path": "/mas/ko/observability/otel/collector-config",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/otel/instrumentation",
+              "path": "/mas/ko/observability/otel/instrumentation",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/otel/semantic-conventions",
+              "path": "/mas/ko/observability/otel/semantic-conventions",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/overview",
+              "path": "/mas/ko/observability/overview",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/three-pillars",
+              "path": "/mas/ko/observability/three-pillars",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/tracing/concepts",
+              "path": "/mas/ko/observability/tracing/concepts",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/tracing/jaeger-setup",
+              "path": "/mas/ko/observability/tracing/jaeger-setup",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/tracing/tempo-integration",
+              "path": "/mas/ko/observability/tracing/tempo-integration",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "observability/tracing/trace-analysis",
+              "path": "/mas/ko/observability/tracing/trace-analysis",
+              "sidebar": "observabilitySidebar"
+            },
+            {
+              "id": "orchestration/activity-patterns",
+              "path": "/mas/ko/orchestration/activity-patterns",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "orchestration/error-handling",
+              "path": "/mas/ko/orchestration/error-handling",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "orchestration/saga-patterns",
+              "path": "/mas/ko/orchestration/saga-patterns",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "orchestration/temporal-overview",
+              "path": "/mas/ko/orchestration/temporal-overview",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "orchestration/workflow-design",
+              "path": "/mas/ko/orchestration/workflow-design",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "policy/agent-authorization",
+              "path": "/mas/ko/policy/agent-authorization",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "policy/opa-overview",
+              "path": "/mas/ko/policy/opa-overview",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "policy/policy-as-code",
+              "path": "/mas/ko/policy/policy-as-code",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "policy/resource-policies",
+              "path": "/mas/ko/policy/resource-policies",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "storage/agent-knowledge-graph",
+              "path": "/mas/ko/storage/agent-knowledge-graph",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "storage/graph-modeling",
+              "path": "/mas/ko/storage/graph-modeling",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "storage/neo4j-overview",
+              "path": "/mas/ko/storage/neo4j-overview",
+              "sidebar": "frameworksSidebar"
+            },
+            {
+              "id": "storage/relationship-patterns",
+              "path": "/mas/ko/storage/relationship-patterns",
+              "sidebar": "frameworksSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "architectureSidebar": {
+              "link": {
+                "path": "/mas/ko/architecture/",
+                "label": "architecture/index"
+              }
+            },
+            "frameworksSidebar": {
+              "link": {
+                "path": "/mas/ko/frameworks/comparison",
+                "label": "frameworks/comparison"
+              }
+            },
+            "observabilitySidebar": {
+              "link": {
+                "path": "/mas/ko/observability/overview",
+                "label": "observability/overview"
+              }
+            },
+            "implementationSidebar": {
+              "link": {
+                "path": "/mas/ko/implementation/quickstart",
+                "label": "implementation/quickstart"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

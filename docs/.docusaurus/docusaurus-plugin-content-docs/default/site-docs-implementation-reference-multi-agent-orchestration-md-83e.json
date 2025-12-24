@@ -1,0 +1,29 @@
+{
+  "id": "implementation/reference/multi-agent-orchestration",
+  "title": "Multi-Agent Orchestration",
+  "description": "Reference architecture for orchestrating multiple agents",
+  "source": "@site/docs/implementation/reference/multi-agent-orchestration.md",
+  "sourceDirName": "implementation/reference",
+  "slug": "/implementation/reference/multi-agent-orchestration",
+  "permalink": "/mas/ko/implementation/reference/multi-agent-orchestration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/reference/multi-agent-orchestration.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Multi-Agent Orchestration",
+    "description": "Reference architecture for orchestrating multiple agents"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Development Setup",
+    "permalink": "/mas/ko/implementation/development-setup"
+  },
+  "next": {
+    "title": "Research Agent System",
+    "permalink": "/mas/ko/implementation/reference/research-agent-system"
+  }
+}

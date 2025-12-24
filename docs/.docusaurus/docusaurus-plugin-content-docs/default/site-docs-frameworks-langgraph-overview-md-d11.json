@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/langgraph/overview",
+  "title": "LangGraph Overview",
+  "description": "Introduction to LangGraph for building stateful multi-agent applications",
+  "source": "@site/docs/frameworks/langgraph/overview.md",
+  "sourceDirName": "frameworks/langgraph",
+  "slug": "/frameworks/langgraph/overview",
+  "permalink": "/mas/ko/frameworks/langgraph/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/langgraph/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "LangGraph Overview",
+    "description": "Introduction to LangGraph for building stateful multi-agent applications"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Framework Comparison",
+    "permalink": "/mas/ko/frameworks/comparison"
+  },
+  "next": {
+    "title": "Graph Architecture",
+    "permalink": "/mas/ko/frameworks/langgraph/graph-architecture"
+  }
+}

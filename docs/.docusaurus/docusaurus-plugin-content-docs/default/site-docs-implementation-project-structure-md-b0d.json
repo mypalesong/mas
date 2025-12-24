@@ -1,0 +1,29 @@
+{
+  "id": "implementation/project-structure",
+  "title": "Project Structure",
+  "description": "Recommended project organization for MAS applications",
+  "source": "@site/docs/implementation/project-structure.md",
+  "sourceDirName": "implementation",
+  "slug": "/implementation/project-structure",
+  "permalink": "/mas/ko/implementation/project-structure",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/project-structure.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Project Structure",
+    "description": "Recommended project organization for MAS applications"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Quickstart",
+    "permalink": "/mas/ko/implementation/quickstart"
+  },
+  "next": {
+    "title": "Development Setup",
+    "permalink": "/mas/ko/implementation/development-setup"
+  }
+}

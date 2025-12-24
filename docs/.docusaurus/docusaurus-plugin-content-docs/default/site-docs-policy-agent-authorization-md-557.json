@@ -1,0 +1,29 @@
+{
+  "id": "policy/agent-authorization",
+  "title": "Agent Authorization",
+  "description": "Fine-grained authorization for multi-agent systems",
+  "source": "@site/docs/policy/agent-authorization.md",
+  "sourceDirName": "policy",
+  "slug": "/policy/agent-authorization",
+  "permalink": "/mas/ko/policy/agent-authorization",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/policy/agent-authorization.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Agent Authorization",
+    "description": "Fine-grained authorization for multi-agent systems"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Policy as Code",
+    "permalink": "/mas/ko/policy/policy-as-code"
+  },
+  "next": {
+    "title": "Resource Policies",
+    "permalink": "/mas/ko/policy/resource-policies"
+  }
+}

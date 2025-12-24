@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/autogen/custom-agents",
+  "title": "Custom Agents",
+  "description": "Building specialized agents in AutoGen",
+  "source": "@site/docs/frameworks/autogen/custom-agents.md",
+  "sourceDirName": "frameworks/autogen",
+  "slug": "/frameworks/autogen/custom-agents",
+  "permalink": "/mas/ko/frameworks/autogen/custom-agents",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/autogen/custom-agents.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Custom Agents",
+    "description": "Building specialized agents in AutoGen"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Code Execution",
+    "permalink": "/mas/ko/frameworks/autogen/code-execution"
+  },
+  "next": {
+    "title": "Temporal Overview",
+    "permalink": "/mas/ko/orchestration/temporal-overview"
+  }
+}

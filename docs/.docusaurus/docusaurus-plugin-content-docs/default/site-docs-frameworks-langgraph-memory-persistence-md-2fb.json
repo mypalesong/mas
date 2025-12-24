@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/langgraph/memory-persistence",
+  "title": "Memory & Persistence",
+  "description": "State persistence and memory management in LangGraph",
+  "source": "@site/docs/frameworks/langgraph/memory-persistence.md",
+  "sourceDirName": "frameworks/langgraph",
+  "slug": "/frameworks/langgraph/memory-persistence",
+  "permalink": "/mas/ko/frameworks/langgraph/memory-persistence",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/langgraph/memory-persistence.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Memory & Persistence",
+    "description": "State persistence and memory management in LangGraph"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "State Machines",
+    "permalink": "/mas/ko/frameworks/langgraph/state-machines"
+  },
+  "next": {
+    "title": "Human-in-the-Loop",
+    "permalink": "/mas/ko/frameworks/langgraph/human-in-loop"
+  }
+}

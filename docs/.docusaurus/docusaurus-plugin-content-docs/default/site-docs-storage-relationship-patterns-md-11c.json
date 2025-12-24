@@ -1,0 +1,29 @@
+{
+  "id": "storage/relationship-patterns",
+  "title": "Relationship Patterns",
+  "description": "Graph relationship patterns for multi-agent systems",
+  "source": "@site/docs/storage/relationship-patterns.md",
+  "sourceDirName": "storage",
+  "slug": "/storage/relationship-patterns",
+  "permalink": "/mas/ko/storage/relationship-patterns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/storage/relationship-patterns.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Relationship Patterns",
+    "description": "Graph relationship patterns for multi-agent systems"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Agent Knowledge Graph",
+    "permalink": "/mas/ko/storage/agent-knowledge-graph"
+  },
+  "next": {
+    "title": "OPA Overview",
+    "permalink": "/mas/ko/policy/opa-overview"
+  }
+}

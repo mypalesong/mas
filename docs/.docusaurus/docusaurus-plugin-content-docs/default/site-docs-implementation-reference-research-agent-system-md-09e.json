@@ -1,0 +1,29 @@
+{
+  "id": "implementation/reference/research-agent-system",
+  "title": "Research Agent System",
+  "description": "Building a research-focused multi-agent system",
+  "source": "@site/docs/implementation/reference/research-agent-system.md",
+  "sourceDirName": "implementation/reference",
+  "slug": "/implementation/reference/research-agent-system",
+  "permalink": "/mas/ko/implementation/reference/research-agent-system",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/reference/research-agent-system.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Research Agent System",
+    "description": "Building a research-focused multi-agent system"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Multi-Agent Orchestration",
+    "permalink": "/mas/ko/implementation/reference/multi-agent-orchestration"
+  },
+  "next": {
+    "title": "Code Generation Pipeline",
+    "permalink": "/mas/ko/implementation/reference/code-generation-pipeline"
+  }
+}

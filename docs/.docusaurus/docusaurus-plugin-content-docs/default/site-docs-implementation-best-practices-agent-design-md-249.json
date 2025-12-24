@@ -1,0 +1,29 @@
+{
+  "id": "implementation/best-practices/agent-design",
+  "title": "Agent Design",
+  "description": "Best practices for designing agents",
+  "source": "@site/docs/implementation/best-practices/agent-design.md",
+  "sourceDirName": "implementation/best-practices",
+  "slug": "/implementation/best-practices/agent-design",
+  "permalink": "/mas/ko/implementation/best-practices/agent-design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/best-practices/agent-design.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Agent Design",
+    "description": "Best practices for designing agents"
+  },
+  "sidebar": "implementationSidebar",
+  "previous": {
+    "title": "Monitoring Stack",
+    "permalink": "/mas/ko/implementation/deployment/monitoring-stack"
+  },
+  "next": {
+    "title": "Error Handling",
+    "permalink": "/mas/ko/implementation/best-practices/error-handling"
+  }
+}

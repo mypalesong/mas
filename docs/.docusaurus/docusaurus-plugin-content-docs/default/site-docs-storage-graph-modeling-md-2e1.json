@@ -1,0 +1,29 @@
+{
+  "id": "storage/graph-modeling",
+  "title": "Graph Modeling",
+  "description": "Designing graph schemas for multi-agent systems",
+  "source": "@site/docs/storage/graph-modeling.md",
+  "sourceDirName": "storage",
+  "slug": "/storage/graph-modeling",
+  "permalink": "/mas/ko/storage/graph-modeling",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/storage/graph-modeling.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Graph Modeling",
+    "description": "Designing graph schemas for multi-agent systems"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Neo4j Overview",
+    "permalink": "/mas/ko/storage/neo4j-overview"
+  },
+  "next": {
+    "title": "Agent Knowledge Graph",
+    "permalink": "/mas/ko/storage/agent-knowledge-graph"
+  }
+}

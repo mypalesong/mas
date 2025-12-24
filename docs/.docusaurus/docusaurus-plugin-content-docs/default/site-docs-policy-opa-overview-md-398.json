@@ -1,0 +1,29 @@
+{
+  "id": "policy/opa-overview",
+  "title": "OPA Overview",
+  "description": "Open Policy Agent for Multi-Agent System authorization",
+  "source": "@site/docs/policy/opa-overview.md",
+  "sourceDirName": "policy",
+  "slug": "/policy/opa-overview",
+  "permalink": "/mas/ko/policy/opa-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/policy/opa-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "OPA Overview",
+    "description": "Open Policy Agent for Multi-Agent System authorization"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Relationship Patterns",
+    "permalink": "/mas/ko/storage/relationship-patterns"
+  },
+  "next": {
+    "title": "Policy as Code",
+    "permalink": "/mas/ko/policy/policy-as-code"
+  }
+}

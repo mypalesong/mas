@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/langgraph/graph-architecture",
+  "title": "Graph Architecture",
+  "description": "Designing effective graph architectures in LangGraph",
+  "source": "@site/docs/frameworks/langgraph/graph-architecture.md",
+  "sourceDirName": "frameworks/langgraph",
+  "slug": "/frameworks/langgraph/graph-architecture",
+  "permalink": "/mas/ko/frameworks/langgraph/graph-architecture",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/langgraph/graph-architecture.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Graph Architecture",
+    "description": "Designing effective graph architectures in LangGraph"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "LangGraph Overview",
+    "permalink": "/mas/ko/frameworks/langgraph/overview"
+  },
+  "next": {
+    "title": "State Machines",
+    "permalink": "/mas/ko/frameworks/langgraph/state-machines"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "implementation/quickstart",
+  "title": "Quickstart",
+  "description": "Get started with Multi-Agent System development",
+  "source": "@site/docs/implementation/quickstart.md",
+  "sourceDirName": "implementation",
+  "slug": "/implementation/quickstart",
+  "permalink": "/mas/ko/implementation/quickstart",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/implementation/quickstart.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Quickstart",
+    "description": "Get started with Multi-Agent System development"
+  },
+  "sidebar": "implementationSidebar",
+  "next": {
+    "title": "Project Structure",
+    "permalink": "/mas/ko/implementation/project-structure"
+  }
+}

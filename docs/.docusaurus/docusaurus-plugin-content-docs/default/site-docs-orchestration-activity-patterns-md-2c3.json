@@ -1,0 +1,29 @@
+{
+  "id": "orchestration/activity-patterns",
+  "title": "Activity Patterns",
+  "description": "Patterns for implementing activities in Temporal workflows",
+  "source": "@site/docs/orchestration/activity-patterns.md",
+  "sourceDirName": "orchestration",
+  "slug": "/orchestration/activity-patterns",
+  "permalink": "/mas/ko/orchestration/activity-patterns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/orchestration/activity-patterns.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Activity Patterns",
+    "description": "Patterns for implementing activities in Temporal workflows"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Workflow Design",
+    "permalink": "/mas/ko/orchestration/workflow-design"
+  },
+  "next": {
+    "title": "Saga Patterns",
+    "permalink": "/mas/ko/orchestration/saga-patterns"
+  }
+}

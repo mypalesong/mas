@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/autogen/group-chat",
+  "title": "Group Chat",
+  "description": "Multi-agent group conversations in AutoGen",
+  "source": "@site/docs/frameworks/autogen/group-chat.md",
+  "sourceDirName": "frameworks/autogen",
+  "slug": "/frameworks/autogen/group-chat",
+  "permalink": "/mas/ko/frameworks/autogen/group-chat",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/autogen/group-chat.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Group Chat",
+    "description": "Multi-agent group conversations in AutoGen"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Conversation Patterns",
+    "permalink": "/mas/ko/frameworks/autogen/conversation-patterns"
+  },
+  "next": {
+    "title": "Code Execution",
+    "permalink": "/mas/ko/frameworks/autogen/code-execution"
+  }
+}

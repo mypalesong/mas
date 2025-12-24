@@ -1,0 +1,29 @@
+{
+  "id": "orchestration/workflow-design",
+  "title": "Workflow Design",
+  "description": "Designing effective workflows for Multi-Agent orchestration",
+  "source": "@site/docs/orchestration/workflow-design.md",
+  "sourceDirName": "orchestration",
+  "slug": "/orchestration/workflow-design",
+  "permalink": "/mas/ko/orchestration/workflow-design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/orchestration/workflow-design.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Workflow Design",
+    "description": "Designing effective workflows for Multi-Agent orchestration"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Temporal Overview",
+    "permalink": "/mas/ko/orchestration/temporal-overview"
+  },
+  "next": {
+    "title": "Activity Patterns",
+    "permalink": "/mas/ko/orchestration/activity-patterns"
+  }
+}

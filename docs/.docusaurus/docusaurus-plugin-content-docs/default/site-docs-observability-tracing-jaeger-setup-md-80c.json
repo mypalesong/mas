@@ -1,0 +1,29 @@
+{
+  "id": "observability/tracing/jaeger-setup",
+  "title": "Jaeger Setup",
+  "description": "Setting up Jaeger for distributed tracing",
+  "source": "@site/docs/observability/tracing/jaeger-setup.md",
+  "sourceDirName": "observability/tracing",
+  "slug": "/observability/tracing/jaeger-setup",
+  "permalink": "/mas/ko/observability/tracing/jaeger-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/tracing/jaeger-setup.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Jaeger Setup",
+    "description": "Setting up Jaeger for distributed tracing"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Tracing Concepts",
+    "permalink": "/mas/ko/observability/tracing/concepts"
+  },
+  "next": {
+    "title": "Tempo Integration",
+    "permalink": "/mas/ko/observability/tracing/tempo-integration"
+  }
+}

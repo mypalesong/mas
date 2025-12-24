@@ -1,0 +1,25 @@
+{
+  "id": "architecture/fault-tolerance",
+  "title": "Fault Tolerance",
+  "description": "Building resilient Multi-Agent Systems that gracefully handle failures",
+  "source": "@site/docs/architecture/fault-tolerance.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/fault-tolerance",
+  "permalink": "/mas/ko/architecture/fault-tolerance",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/architecture/fault-tolerance.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "sidebar_position": 9,
+    "title": "Fault Tolerance",
+    "description": "Building resilient Multi-Agent Systems that gracefully handle failures"
+  },
+  "sidebar": "architectureSidebar",
+  "previous": {
+    "title": "Consensus Mechanisms",
+    "permalink": "/mas/ko/architecture/consensus-mechanisms"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "orchestration/temporal-overview",
+  "title": "Temporal Overview",
+  "description": "Durable workflow orchestration with Temporal for Multi-Agent Systems",
+  "source": "@site/docs/orchestration/temporal-overview.md",
+  "sourceDirName": "orchestration",
+  "slug": "/orchestration/temporal-overview",
+  "permalink": "/mas/ko/orchestration/temporal-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/orchestration/temporal-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Temporal Overview",
+    "description": "Durable workflow orchestration with Temporal for Multi-Agent Systems"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "Custom Agents",
+    "permalink": "/mas/ko/frameworks/autogen/custom-agents"
+  },
+  "next": {
+    "title": "Workflow Design",
+    "permalink": "/mas/ko/orchestration/workflow-design"
+  }
+}

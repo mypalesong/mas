@@ -1,0 +1,29 @@
+{
+  "id": "observability/tracing/trace-analysis",
+  "title": "Trace Analysis",
+  "description": "Analyzing distributed traces in MAS",
+  "source": "@site/docs/observability/tracing/trace-analysis.md",
+  "sourceDirName": "observability/tracing",
+  "slug": "/observability/tracing/trace-analysis",
+  "permalink": "/mas/ko/observability/tracing/trace-analysis",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/tracing/trace-analysis.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Trace Analysis",
+    "description": "Analyzing distributed traces in MAS"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Tempo Integration",
+    "permalink": "/mas/ko/observability/tracing/tempo-integration"
+  },
+  "next": {
+    "title": "Loki Architecture",
+    "permalink": "/mas/ko/observability/logging/loki-architecture"
+  }
+}

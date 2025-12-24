@@ -1,0 +1,29 @@
+{
+  "id": "frameworks/autogen/conversation-patterns",
+  "title": "Conversation Patterns",
+  "description": "Advanced conversation patterns in AutoGen",
+  "source": "@site/docs/frameworks/autogen/conversation-patterns.md",
+  "sourceDirName": "frameworks/autogen",
+  "slug": "/frameworks/autogen/conversation-patterns",
+  "permalink": "/mas/ko/frameworks/autogen/conversation-patterns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/frameworks/autogen/conversation-patterns.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Conversation Patterns",
+    "description": "Advanced conversation patterns in AutoGen"
+  },
+  "sidebar": "frameworksSidebar",
+  "previous": {
+    "title": "AutoGen Overview",
+    "permalink": "/mas/ko/frameworks/autogen/overview"
+  },
+  "next": {
+    "title": "Group Chat",
+    "permalink": "/mas/ko/frameworks/autogen/group-chat"
+  }
+}

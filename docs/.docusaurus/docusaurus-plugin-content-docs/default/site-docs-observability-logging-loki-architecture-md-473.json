@@ -1,0 +1,29 @@
+{
+  "id": "observability/logging/loki-architecture",
+  "title": "Loki Architecture",
+  "description": "Grafana Loki for log aggregation",
+  "source": "@site/docs/observability/logging/loki-architecture.md",
+  "sourceDirName": "observability/logging",
+  "slug": "/observability/logging/loki-architecture",
+  "permalink": "/mas/ko/observability/logging/loki-architecture",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/logging/loki-architecture.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Loki Architecture",
+    "description": "Grafana Loki for log aggregation"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Trace Analysis",
+    "permalink": "/mas/ko/observability/tracing/trace-analysis"
+  },
+  "next": {
+    "title": "Log Aggregation",
+    "permalink": "/mas/ko/observability/logging/log-aggregation"
+  }
+}

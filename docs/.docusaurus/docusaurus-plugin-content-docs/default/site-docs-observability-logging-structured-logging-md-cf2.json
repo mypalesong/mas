@@ -1,0 +1,29 @@
+{
+  "id": "observability/logging/structured-logging",
+  "title": "Structured Logging",
+  "description": "Structured logging best practices for MAS",
+  "source": "@site/docs/observability/logging/structured-logging.md",
+  "sourceDirName": "observability/logging",
+  "slug": "/observability/logging/structured-logging",
+  "permalink": "/mas/ko/observability/logging/structured-logging",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas/tree/guide/docs/docs/observability/logging/structured-logging.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Structured Logging",
+    "description": "Structured logging best practices for MAS"
+  },
+  "sidebar": "observabilitySidebar",
+  "previous": {
+    "title": "Log Aggregation",
+    "permalink": "/mas/ko/observability/logging/log-aggregation"
+  },
+  "next": {
+    "title": "Dashboards",
+    "permalink": "/mas/ko/observability/grafana/dashboards"
+  }
+}
